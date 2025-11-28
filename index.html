@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+  
+  <title>Frontend Mentor | Digitalbank landing page</title>
+
+  <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+  <style>
+    .attribution { font-size: 11px; text-align: center; }
+    .attribution a { color: hsl(228, 45%, 44%); }
+  </style>
+</head>
+<body class="bdy">
+  <style>
+  .header{
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr 1fr;
+  column-gap: 80px;
+  border: 1px solid whitesmoke;
+  height: 0.8cm;
+  row-gap: 20px;
+  }
+  .links{
+    display: grid;
+    grid-template-rows: 1fr;
+    grid-template-columns:1fr 1fr 1fr 1fr 1fr;
+    column-gap: 50px;
+    margin-left: 140px;
+  }
+ .links a{
+  text-decoration: none;
+  gap: 90px;
+  color: rgb(222, 220, 220);
+ }
+ .links :hover{
+  color: hsl(233, 8%, 62%);
+  text-decoration: underline hsl(136, 64%, 51%);
+ }
+ #nxt{
+  font-weight: 300px;
+  font-size: xx-large;
+}
+ .btn{
+  background-image: linear-gradient(hsl(136, 64%, 51%) ,hsl(192, 69%, 51%));
+  border-radius: 20px;
+  border-style: none;
+  color: white;
+  height: 0.8cm;
+  width: 3.5cm;
+ }
+ .next{
+  display: flex;
+  flex-direction: row;
+  border: 1px solid hsl(0, 0%, 98%);
+  height: 12cm;
+  background-color:hsl(0, 0%, 98%) ;
+ }
+ .banking{
+  display: flex;
+  flex-direction: column;
+  margin-top: 80px;
+  margin-left: 140px;
+ }
+.img{
+  margin-left: 335px;
+  background-image: url(bg-intro-desktop.svg);
+}
+.h4{
+  font-size: 18px;
+  color:hsl(233, 8%, 62%);
+}
+.sec{
+  display: flex;
+  flex-direction: row;
+  column-gap: 60px;
+}
+.online{
+display: flex;
+flex-direction: column;
+}
+.last{
+  display: flex;
+  flex-direction: row;
+}
+.carry{
+  display: flex;
+  flex-direction: column;
+}
+.carry a{
+  text-decoration: none;
+  color:hsl(233, 8%, 62%) ;
+}
+.li :hover{
+  color:hsl(136, 64%, 51%);
+}
+.footer{
+  background-color:hsl(233, 26%, 24%);
+  padding: 30px;
+}
+.socials{
+  margin-top: 50px;
+}
+.feet{
+  text-align: center;
+  display: grid;
+  grid-template-columns: 1fr 1fr ;
+  grid-template-rows: 1fr 1fr 1fr ;
+  row-gap:10px;
+}
+.feet :hover{
+  color:hsl(136, 64%, 51%) ;
+}
+.btnn{
+  background-image: linear-gradient(hsl(136, 64%, 51%) ,hsl(192, 69%, 51%));
+  border-radius: 20px;
+  border-style: none;
+  color: white;
+  height: 0.8cm;
+  width: 3.5cm;
+}
+.give{
+  display: flex;
+  flex-direction: column;
+  align-items: end;
+}
+  </style>
+  <header class="header">
+<img src="logo-dark.svg">
+<div class="links">
+  <a href="Home">Home</a>
+  <a href="About">About</a>
+  <a href="Contact">Contact</a>
+  <a href="Blog">Blog</a>
+  <a href="Careers">Careers</a>
+</div>
+  <button class="btn">Request Invite</button>
+  </header>
+
+<section class="next">
+
+  <div class="banking" >
+  <h4 class="h4" id="nxt">Next generation digital banking</h4>
+
+  <p>Take your financial life online. Your Digitalbank account will<br> be a one-stop-shop 
+  for spending, saving, budgeting, investing, and much more.</p>
+
+  <button class="btn">Request Invite</button>
+  </div>
+<img src="image-mockups.png" height="500cm" class="img">
+
+</section>
+  
+
+  <h3 class="h4" id="nxt">Why choose Digitalbank?</h3>
+
+  <p>We leverage Open Banking to turn your bank account into your financial hub. Control 
+  your finances like never before.</p>
+
+  <div class="sec">
+
+    <div class="online">
+      <img src="icon-online.svg" height="150cm" width="150cm">
+  <h4 class="h4">Online Banking</h4>
+  <p>Our modern web and mobile <br>applications allow you to keep track <br>of your finances 
+  wherever you are in the world.</p>
+
+    </div>
+
+    <div class="online">
+    <img src="icon-budgeting.svg" height="150cm" width="150px">
+  <h4 class="h4">Simple Budgeting</h4>
+  <p>See exactly where your money goes<br>each month. Receive notifications <br>when you’re 
+  close to hitting your limits.</p>
+
+    </div>
+
+    <div class="online">
+    <img src="icon-onboarding.svg" height="150cm" width="150cm">
+  <h4 class="h4">Fast Onboarding</h4>
+  <p>We don’t do branches. Open your account in minutes<br> online and start taking control 
+  of your finances right away.</p>
+
+    </div>
+
+    <div class="online">
+    <img src="icon-api.svg" height="150cm" width="150cm">
+  <h4 class="h4">Open API</h4>
+  <p>Manage your savings, investments, pension,<br>and much more from one account.Tracking 
+  your money has never been easier.</p>
+
+    </div>
+</div>
+
+
+  <h3>Latest Articles</h3>
+<div class="last">
+ 
+  <div class="carry">
+  <img src="image-currency.jpg" height="200cm" width="250cm">
+  <p>By Claire Robinson</p>
+  <div class="li">
+  <a href="Receive money in any currency with no fees">Receive money in any currency with no fees</a>
+  </div>
+  <p>The world is getting smaller and we’re becoming more mobile. So why should you be 
+  forced to only receive money in a single …</p>
+
+  </div>
+
+  <div class="carry">
+  <img src="image-restaurant.jpg" height="200cm" width="250cm">
+  <p>By Wilson Hutton</p>
+  <div class="li">
+  <a href="Treat yourself without worrying about money">Treat yourself without worrying about money</a>
+  </div>
+  <p>Our simple budgeting feature allows you to separate out your spending and set 
+  realistic limits each month. That means you …</p>
+
+  </div>
+
+<div class="carry">
+  <img src="image-plane.jpg" height="200" width="250cm">
+  <p>By Wilson Hutton</p>
+  <div class="li">
+  <a href="Take your Digitalbank card wherever you go">Take your Digitalbank card wherever you go</a>
+  </div>
+  <p>We want you to enjoy your travels. This is why we don’t charge any fees on purchases 
+  while you’re abroad. We’ll even show you …</p>
+
+</div>
+
+<div class="carry">
+  <img src="image-confetti.jpg" height="200cm" width="250cm">
+  <p>By Claire Robinson</p>
+  <div class="li">
+  <a href="Our invite-only Beta accounts are now live!">Our invite-only Beta accounts are now live!</a>
+  </div>
+  <p>After a lot of hard work by the whole team, we’re excited to launch our closed beta. 
+  It’s easy to request an invite through the site ...</p>
+
+</div>
+</div>
+
+<div class="footer">
+  <img src="logo-light.svg">
+
+  <div class="socials">
+  <img src="icon-facebook.svg">
+  <img src="icon-youtube.svg">
+  <img src="icon-twitter.svg">
+  <img src="icon-pinterest.svg">
+  <img src="icon-instagram.svg">
+  </div>
+
+  <div class="feet">
+  <a href="About Us">About Us</a>
+  <a href="Contact">Contact</a>
+  <a href="Blog">Blog</a>
+  <a href="Careers">Careers</a>
+  <a href="Support">Support</a>
+  <a href="Privacy Policy">Privacy Policy</a>
+  </div>
+
+  <div class="give">
+  <button class="btnn">Request Invite</button>
+
+  <p>© Digitalbank. All Rights Reserved</p>
+  
+  </div>
+
+</div>
+  <div class="attribution">
+    Challenge by <a href="https://www.frontendmentor.io?ref=challenge" target="_blank">Frontend Mentor</a>. 
+    Coded by <a href="#">Veron</a>.
+  </div>
+</body>
+</html>
